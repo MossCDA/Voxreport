@@ -1,0 +1,64 @@
+VOXREPORT — Dual License
+Copyright (c) 2026 El mohcine Schamel ("Moss")
+https://github.com/MossCDA/VoxReport
+
+================================================================================
+LICENCE 1 — USAGE PERSONNEL, ACADÉMIQUE ET RECHERCHE (open source)
+================================================================================
+
+L'utilisation, la copie, la modification et la distribution de ce logiciel sont
+autorisées GRATUITEMENT aux conditions suivantes :
+
+CONDITIONS D'ÉLIGIBILITÉ :
+  a) Usage strictement personnel, éducatif ou de recherche non commerciale,
+  b) Aucune rémunération directe ou indirecte tirée de l'exploitation,
+  c) Le logiciel n'est pas intégré dans un produit ou service tiers.
+
+OBLIGATIONS :
+  - Conserver la présente notice de copyright dans toute copie ou dérivé.
+  - Mentionner VoxReport et son auteur dans toute publication utilisant ce
+    logiciel ou ses résultats.
+
+FOURNI "EN L'ÉTAT", SANS GARANTIE D'AUCUNE SORTE.
+
+================================================================================
+LICENCE 2 — USAGE INSTITUTIONNEL ET COMMERCIAL
+================================================================================
+
+Tout usage qui ne satisfait pas les conditions de la Licence 1 est soumis à
+la présente licence commerciale. Cela inclut notamment :
+
+  - Déploiement dans une organisation publique ou privée (mairies, forces de
+    sécurité, entreprises de sécurité privée, services d'inspection),
+  - Utilisation dans le cadre d'une mission professionnelle rémunérée,
+  - Redistribution commerciale ou intégration dans un produit tiers,
+  - Formation ou démonstration dans un contexte professionnel rémunéré.
+
+POUR OBTENIR UNE LICENCE COMMERCIALE :
+  Contacter l'auteur via : github.com/MossCDA
+
+L'absence de contrat de licence commerciale signé rend tout usage commercial
+illicite au regard du droit d'auteur français (CPI, articles L.122-1 et suivants).
+
+================================================================================
+AVERTISSEMENT LÉGAL
+================================================================================
+
+L'utilisateur est seul responsable du respect des législations applicables,
+notamment en matière de protection des données personnelles (RGPD) et de
+sécurité des systèmes d'information.
+
+L'auteur décline toute responsabilité quant à l'usage fait de ce logiciel.
+
+================================================================================
+COPYRIGHT
+================================================================================
+
+Toutes les composantes originales de VoxReport — code source, architecture,
+interface, documentation — sont la propriété exclusive de El mohcine Schamel,
+copyright (c) 2026. Tous droits réservés pour les usages non couverts par
+la Licence 1.
+
+Composants tiers utilisés sous leurs licences respectives :
+  - FPDF        Libre d'utilisation (fpdf.org)
+  - PHP         PHP License 3.01
